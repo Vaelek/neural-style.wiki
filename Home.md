@@ -4,3 +4,8 @@ I propose to copy paste here the urls of images using this project :
 
 - [BinaryMind - Queens](https://500px.com/photo/120951905/queen-by-binary-mind-)
 - [BinaryMind - Lamarck](https://500px.com/photo/121559075/lamarck-by-binary-mind-)
+
+---
+[Neural-Style Flickr Album](https://flic.kr/s/aHskjCnyaw) 
+
+_Settings in description. Normalized model, Geforce 750Ti 2GB, image_size 500-650, rendertime around 20 min. for 1000._ 
