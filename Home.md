@@ -10,3 +10,10 @@ I propose to copy paste here the urls of images using this project :
 [Neural-Style Flickr Album](https://flic.kr/s/aHskjCnyaw) 
 
 _Settings in description. Normalized model, Geforce 750Ti 2GB, image_size 500-650, rendertime around 20 min. for 1000._ 
+
+---
+[Six transformations of a view in different Nordic styles](https://youtu.be/X6JsP-gCli4)
+
+[An emerging portrait in Matisse style](https://youtu.be/Hbt6kpvW9tY)
+
+Images created on an "old" AMD64 four cores, 8GB RAM, without GPU. 512px images take about one hour. Above 640px, everything stalls when all RAM is used up. 
