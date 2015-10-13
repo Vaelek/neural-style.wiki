@@ -17,6 +17,7 @@ _Settings in description. Normalized model, Geforce 750Ti 2GB, image_size 500-65
 [An emerging portrait in Matisse style](https://youtu.be/Hbt6kpvW9tY)
 
 And my new blog posts:
+
 [My portrait in the making](http://liipetti.net/erratic/2015/10/13/my-portrait-in-the-making/)
 
 [Sarvikallio and beyond](http://liipetti.net/erratic/2015/10/13/sarvikallio-and-beyond/)
