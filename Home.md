@@ -22,6 +22,8 @@ And my new blog posts:
 
 [Sarvikallio and beyond](http://liipetti.net/erratic/2015/10/13/sarvikallio-and-beyond/)
 
+Images created on an "old" AMD64 four cores, 8GB RAM, without GPU. 512px images take about one hour. Above 640px, everything stalls when all RAM is used up. 
+
 [About my recent experiments in doing more original things instead of imitating style](http://liipetti.net/erratic/2015/11/10/beyond-imitating-style/)
 
-Images created on an "old" AMD64 four cores, 8GB RAM, without GPU. 512px images take about one hour. Above 640px, everything stalls when all RAM is used up. 
+The latter experiments use only three lowest layers and most images are from iterations 50 to 300. I also tried ADAM which I found working well for this kind of work.
