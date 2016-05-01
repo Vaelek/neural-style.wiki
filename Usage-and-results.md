@@ -53,6 +53,6 @@ As you may have noticed, NIN gets rather strange results from time to time, this
 
 **NIN Example**
 
-    th neural_style.lua -style_image style17.jpg -content_image img17.png -output_image MASSE/profile17.png -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -gpu 0 -backend clnn -num_iterations 300 -content_layers relu0,relu3,relu7,relu12 -content_weight 2 -style_weight 550 -style_layers relu0,relu3,relu7,relu12 -image_size 1433 -optimizer lbfgs -print_iter 25 -save_iter 20
+    th neural_style.lua -style_image style17.jpg -content_image img17.png -output_image MASSE/profile17.png -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -gpu 0 -num_iterations 300 -content_layers relu0,relu3,relu7,relu12 -content_weight 2 -style_weight 550 -style_layers relu0,relu3,relu7,relu12 -image_size 1433 -optimizer lbfgs -print_iter 25 -save_iter 20
 
-Results in [this](http://imgur.com/a/8w54W)
+Results in [this](http://imgur.com/a/8w54W), made with an R9 390 (8GB VRAM)
