@@ -2,6 +2,8 @@
 
 Welcome to the Neural style wiki, on this page there will be some information about how to install, resources and quick tips.
 
+---
+
 ##Installation
 
 On the main github page there are several links to where everything can be downloaded, please follow all instruction for each dependency carefully. Here's a small checklist of the absolute basics per backend-type.
@@ -60,6 +62,8 @@ now you just have to perform:
 
 and voila, everything is ready to go.
 
+---
+
 ##Basic usage
 
 After you installed everything, cd into the neural-style-master folder
@@ -80,6 +84,8 @@ To use your GPU you may need to add some extra options:
 
 For more advanced options check [Usage and results](https://github.com/jcjohnson/neural-style/wiki/Usage-and-results)
 
+---
+
 ##A few cautions
 
 Neural Style uses a lot of resources. All of your GPU or CPU depending which you use.
@@ -87,6 +93,8 @@ Neural Style uses a lot of resources. All of your GPU or CPU depending which you
 There is a hard limit on how large your images can be rendered, if you want a 1200px imagelength you need approximately 10GB of VRAM using GPU or 25GB of RAM using CPU.
 
 CPU is way slower than GPU, most people who use CPU based rendering have CPUs that cost more than your standard PC and even then it takes them 12 hours per image. GPU users with decent GPUs can finish the same 1000 iterations within 10 minutes
+
+---
 
 ##Quick FAQ
 
