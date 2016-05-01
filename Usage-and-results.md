@@ -28,7 +28,7 @@ For some people `-optimizer adam` made them able to add a few pixels to their ma
 
 **NIN**
 
-After you installed the NIN module, it can be called for using the following options (these must be added after `th neutral-style.sh`, the same goes for all other options on this page)
+After you installed the NIN module, it can be called if you add the following parameters (these must be added after `th neutral-style.sh`, the same goes for all other options on this page)
 
     -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
 (Assuming you put the downloaded NIN model files into your /neural-style-master/models folder)
