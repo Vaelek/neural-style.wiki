@@ -29,3 +29,5 @@ The latter experiments use only three lowest layers and most images are from ite
 ---
 
 Congrats too to @jcjohnson (et al) for a new alternative technique! http://arxiv.org/abs/1603.08155 fascinating how this alternative composition of the Style Transfer problem emphasizes recognized attributes of the content image....
+
+Written by joker-b, htoyryla, quematech and binarymind
