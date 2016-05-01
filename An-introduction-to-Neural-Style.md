@@ -98,14 +98,14 @@ CPU is way slower than GPU, most people who use CPU based rendering have CPUs th
 
 ##Quick FAQ
 
-Q Windows support when?
+**Q** Windows support when?
 
-A Not anytime soon and probably never officially, you're free to try for yourself though!
+**A** Not anytime soon and probably never officially, you're free to try for yourself though!
 
-Q I got an error [input long error here] pls help!
+**Q** I got an error [input long error here] pls help!
 
-A Check if you instlled everyhting, check if your CUDA and/or OpenCL are working, check if you used the right backend, if everything seems okay, try adding `-image_size 40` to your command, if that doesn't return an error you can gradually increase from 40 until it gives an error again, it means that your PC isn't good enough to process the default `-image_size 512`. If it still failed with `-image_size 40` raise an issue here on github with all the logs/information you can provide.
+**A** Check if you instlled everyhting, check if your CUDA and/or OpenCL are working, check if you used the right backend, if everything seems okay, try adding `-image_size 40` to your command, if that doesn't return an error you can gradually increase from 40 until it gives an error again, it means that your PC isn't good enough to process the default `-image_size 512`. If it still failed with `-image_size 40` raise an issue here on github with all the logs/information you can provide.
 
-Q I want more pixels!!!
+**Q** I want more pixels!!!
 
-A Check the [Usage and results](https://github.com/jcjohnson/neural-style/wiki/Usage-and-results) for useful tips
+**A** Check the [Usage and results](https://github.com/jcjohnson/neural-style/wiki/Usage-and-results) for useful tips
