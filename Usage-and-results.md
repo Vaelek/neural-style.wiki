@@ -2,7 +2,7 @@
 On this page, there will be an explanation for most `-[options]`, what they change and how it effects the resulting imagery. On this page there will also be a few examples you can use.
 
 ###NIN and VGG-19
-At the moment, only 2 models can be selected, VGG-19 and NIN. VGG-19 will be installed by default if you followed the instructions. The NIN model files have to be downloaded and moved to /neural-style-master/models
+At the moment, only 2 models can be selected, VGG-19 and NIN. VGG-19 will be installed by default if you followed the instructions. The NIN model files have to be downloaded and moved to /neural-style-master/models beforehand.
 
     -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
 (Assuming you put the downloaded NIN model files into your /neural-style-master/models folder)
