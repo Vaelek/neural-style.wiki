@@ -72,7 +72,7 @@ The basic command exist out of `th neural-style.lua` with multiple options as sp
 
 **Setting up basic `-options`**
 
-To specify your input and output images you add `-style_image <image1.jpg> -content_image <image2.jpg> -output_image <output.png>` note that your images should be in the /neural-style-master folder and when you specify the same output.png it will **overwrite** any images that already have that name!
+To specify your input and output images you add `-style_image <image1.jpg> -content_image <image2.jpg> -output_image <output.png>` note that your style and content pictures should be in the /neural-style-master folder and when you specify the same output.png it will **overwrite** any images that already have that name!
 
 To use your GPU you may need to add some extra options:
 
