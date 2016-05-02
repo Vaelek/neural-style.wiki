@@ -78,7 +78,7 @@ To use your GPU you may need to add some extra options:
 
 `-backend cudnn -gpu 0` or `-backend cunn -gpu 0` for CUDA users 
 
-`-backend clnn -gpu 0` for AMD users
+`-backend clnn -gpu 0` for OpenCL users
 
 `-backend OpenCL -gpu -1` or just `-gpu -1` for CPU users
 
