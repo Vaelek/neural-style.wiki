@@ -54,7 +54,7 @@ This section will try to list most working models and all their details, anyone 
 
 **_model name_** by **_company/creator/group_**
 
-_short description of the model, what it is trying to achieve and/or what the results were_
+_short description of the model, what it is trying to achieve, what the results were and how it performed_
 
 Model file: _fullmodelname_.caffemodel
 
