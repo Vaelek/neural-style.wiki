@@ -20,12 +20,12 @@ When browsing the web, neural models are specified as either "trained" or "untra
 
 Before you begin installing everything with "neural model" in the title from github, realize that not every neural model will work. If a model has specific dependencies other than torch, like AlexNet which needs GROUP, expect them to fail.
 
-A model exist out of 2 files: a **.caffemodel** and a **.prototxt**, the .caffemodel has all the data and the .prototxt has the deployment instructions for said data. These models can in theory be copied to any folder in your /neural-style-master folder, but it's recommended to copy them to your /neural-style-master/models folder to keep things organized. If you decide to copy them somewhere else you'll have to edit the commands somewhat.
+A model exist out of 2 files: a **.caffemodel** and a **.prototxt**, the .caffemodel has all the data and the .prototxt has the deployment instructions for said data. These models can in theory be copied to any folder in your /neural-style-master folder, but it's recommended to copy them to your /neural-style-master/models folder to keep things organized. If you decide to copy them somewhere else you'll have to modify the commands somewhat.
 
 ### Basic usage
 
 To use the newly installed models you'll have to call them using the parameters `-model_file models/[modelname]` and `-proto_file models/[protoname]` In which [modelname] and [protoname] are the full names of the files with their extension.
-Next to that you also have to call different layers with `-content_layers` and `-style_layers`, which layers have to be called differs for each model. You can find which have to be called in the .ptototxt file like this:
+Next to that you also have to call different layers with `-content_layers` and `-style_layers`, which layers have to be called differs for each model. You can find which have to be called in the .prototxt file like this:
 
 layers {
 
@@ -58,7 +58,7 @@ _short description of the model, what it is trying to achieve and/or what the re
 
 Model file: _fullmodelname_.caffemodel
 
-Proto file: _fullprotoname_.prototext
+Proto file: _fullprotoname_.prototxt
 
 Layers used: _relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_
 
@@ -66,7 +66,7 @@ Basic command:
 
     th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/fullmodelname.caffemodel -proto_file models/fullprotoname.prototxt -content_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer# -style_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer#
 
-Source: [link to where caffemodel and prototext can be downloaded](https://about:blank)
+Source: [link to where caffemodel and prototxt can be downloaded](https://about:blank)
 
 ---
 
