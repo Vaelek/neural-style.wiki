@@ -2,18 +2,20 @@
 On this page, there will be an explanation for most `-[options]`, what they change and how it effects the resulting imagery. On this page there will also be a few examples you can use.
 
 ###NIN and VGG-19
-At the moment, only 2 models can be selected, VGG-19 and NIN. VGG-19 will be installed by default if you followed the instructions. The NIN model files have to be downloaded and moved to /neural-style-master/models beforehand.
+At the moment only 2 models have been thoroughly tested with neural style: VGG-19 and NIN. VGG-19 will be installed by default if you followed the instructions. The NIN model files have to be downloaded and moved to /neural-style-master/models beforehand as per instructions on the main github page.
 
     -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
 (Assuming you put the downloaded NIN model files into your /neural-style-master/models folder)
 
-Note that the `-content_layers` and `-style_layers` are not optional and should always be used when using the NIN-model
+Note that the `-content_layers` and `-style_layers` are not optional and should always be used when using the NIN-model, or any other model than VGG-19.
 
 ###The difference, NIN or VGG-19
 
 **VGG-19** is easy to use and has the best results without changing or adding any parameters, but uses way more resources and most people will only be able to get about 700px max with 4GB VRAM or 8GB RAM
 
 **NIN** uses way less resources and can get you up to 1200px with 4GB VRAM or 8GB RAM at the same speed, however, to get good results you will have to add/change loads of parameters.
+
+Alternative untested models can also be used, but this is heavily discouraged for new users, more info is available here: [Using Other Neural Models](https://github.com/jcjohnson/neural-style/wiki/Using-Other-Neural-Models)
 
 ###Parameters and options
 
