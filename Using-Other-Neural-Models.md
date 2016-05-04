@@ -144,6 +144,7 @@ These have yet to be converted to the skeleton format because need testing to se
   -there are many VGG16 models trained differently at http://ccvl.stat.ucla.edu/ccvl
 
   -start from model.caffemodel, train.prototxt from  http://ccvl.stat.ucla.edu/ccvl/DeepLab/ , they work well with neural-style defaults, memory usage similar typical to VGG16, around 3.8G on CPU for default images at 512px.
+  -sdz: Tested the FOV model. Can create images up to 650px with the opencl backend and 8GB VRAM, CUDA performance should be better. adam has almost no effect on VRAM usage.
 
 * VGG codalab
 
