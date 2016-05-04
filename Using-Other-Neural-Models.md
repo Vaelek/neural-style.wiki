@@ -1,6 +1,6 @@
 # Neural Models #
 
-This page is still under construction, testing and/or training alternative models is definitely not for beginners.
+This page is still under construction, testing and/or training alternative models is definitely not for beginners. If you want to help testing/share your findings, feel free to get in contact via issue #217 or send a message to the editors.
 
 ---
 
