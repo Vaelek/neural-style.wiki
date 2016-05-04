@@ -129,11 +129,15 @@ These have yet to be converted to the skeleton format because need testing to se
 
   -Produced good results for landscapes and cityscapes (via: Hannu)
 
-  -
+  -Download files from http://places.csail.mit.edu/downloadCNN.html (Link for Places205-VGG). VGG-16 CNN trained on 205 scene categories of Places Database with  2.5 million images.
+
+ -memory usage typical for VGG16, around 3.8G on CPU for default images at 512px. 
 
 * VGG deeplab
 
-  -
+  -there are many VGG16 models trained differently at http://ccvl.stat.ucla.edu/ccvl
+
+  -start from model.caffemodel, train.prototxt from  http://ccvl.stat.ucla.edu/ccvl/DeepLab/ , they work well with neural-style defaults, memory usage similar typical to VGG16, around 3.8G on CPU for default images at 512px.
 
 * VGG codalab
 
