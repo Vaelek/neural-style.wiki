@@ -147,7 +147,7 @@ These have yet to be converted to the skeleton format because need testing to se
 
 * VGG codalab
 
-  -
+  - htoyryla: found out that the VGG19 from codalab site is identical to the VGG19 ILSRVC which is the default in neural-style
 
 ---
 
