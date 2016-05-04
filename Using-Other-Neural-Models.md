@@ -153,6 +153,14 @@ These have yet to be converted to the skeleton format because need testing to se
 
   - htoyryla: found out that the VGG19 from codalab site is identical to the VGG19 ILSRVC which is the default in neural-style
 
+* [Places_CNDS_models](https://github.com/lwwang/Places_CNDS_model)
+
+  - Did not work when using all layers, but after i specified certain layers it would produce [good results](http://imgur.com/a/aSh2X)
+
+  - Great resource use, got up to 1500px with 8GB of VRAM, comparable to the NIN model.
+
+  - These layers were specified: `relu1,relu2,relu3_1,relu3_2,relu4_1,relu4_2,relu5_1,relu5_2`
+
 ---
 
 This is it for now, more testing and time is needed to test all the other available models, you can find more models and information about them below, feel free to test them for yourself and add them to this wiki using the provided skeleton.
