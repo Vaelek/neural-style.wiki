@@ -12,15 +12,19 @@ Next to the mentioned VGG 19 and NIN models, there are other models available wh
 
 Neural models themselves are quite complicated, some see them as the beginnings of AI while others see them as a gimmick. For neural style however, they are ways to roughly interpret your image like a human would. But some people see a half-empty glass while others half-full, some people see a bunch of barf on a white piece of paper, others see true art. The same can be said for different neural styles, depending on how they are coded and what they have experienced, they interpret things differently.
 
-**Trained vs untrained**
+**Trained models vs untrained networks**
 
-When browsing the web, neural models are specified as either "trained" or "untrained", trained basically means experienced, the model has a set way to interpret things. Untrained models are inexperienced, they can still be trained to interpret things in a specific way. On this wiki pages we'll mostly mention trained models, as untrained models can be too unpredictable. This wiki won't teach you how to train untrained models.
+Neural networks need to be trained with images in order to be useful in neural-style. One should understand the difference between a structure of a neural network and a fully trained network, roughly like a difference between a computer without or with software. VGG19, for instance, refers to a certain neural network structure defined in the deploy (or train) prototxt file. When we talk of VGG19 model which we use in neural-style we are actually referring to a VGG19 network trained with ILSVRC12 image dataset to classify images. You should be aware of that there can (and do) exist VGG19 networks trained differently, and that this can make a difference how they behave in neural-style. A model trained with different data will respond differently to features in images. In fact, on this page you will find pointers to several differently trained models based on VGG16 and VGG19.
 
 ### Installing new models
 
-Before you begin installing everything with "neural model" in the title from github, realize that not every neural model will work. If a model has specific dependencies other than torch, like AlexNet which needs GROUP, expect them to fail.
+Before you begin installing everything with "neural model" in the title from github, realize that not every neural model will work. Neural-style should work with models in .caffemodel format unless they contain features not supported in torch, (like AlexNet which needs GROUP).
 
-A model exist out of 2 files: a **.caffemodel** and a **.prototxt**, the .caffemodel has all the data and the .prototxt has the deployment instructions for said data. These models can in theory be copied to any folder in your /neural-style-master folder, but it's recommended to copy them to your /neural-style-master/models folder to keep things organized. If you decide to copy them somewhere else you'll have to modify the commands somewhat.
+A model exist out of 2 files: a **.caffemodel** and a **.prototxt**, the .caffemodel is the actual model and the .prototxt described the structure of the neural network. These models can in theory be copied to any folder in your /neural-style-master folder, but it's recommended to copy them to your /neural-style-master/models folder to keep things organized. If you decide to copy them somewhere else you'll have to modify the commands somewhat.
+
+NOTE: If you start experimenting with additional models, it may be a good practice to create subdirectories in the models directory, becauser there is no convention for naming models, so you may find several different files named model.caffemodel and train.prototxt.
+
+For using a model in neural-style, you need a prototxt with either "deploy" or "train" in the filename. In many cases, a deploy prototxt is not provided, and a train.prototxt also has the necessary contents to describe the network. Prototxt files named "solver" contain settings for the training process. 
 
 ### Basic usage
 
