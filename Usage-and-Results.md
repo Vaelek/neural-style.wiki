@@ -28,7 +28,7 @@ If you decide to use VGG-19, the next command will probably suffice for 90% of t
     th neural_style.lua -style_image [styleimage.jpg] -content_image [contentimage.jpg] -output_image [how_your_resulting_image_will_be_called.png] -backend [your preferred backend] -image_size [length of resulting image in pixels]
 Like stated before [length of resulting image in pixels] will have to rather low to avoid errors. If you're not sure you have enough horsepower, start with 400, if that goes well, go up 100px, etc until you start receiving errors. If it crashes at 400, go down 50px etc until you don't receive an error anymore. This can be as low as 40 pixels and if that's the case, using the NIN model is recommended. Also consider that the scale is logarithmic not linear, so don't expect to be able to push double the amount of pixel length with double the amount of (V)RAM. 
 
-For some people `-optimizer adam` made them able to add a few pixels to their max, the same goes for `-backend cudnn`.
+For some people `-optimizer adam` enabled them to add a few pixels to their max, the same goes for `-backend cudnn`.
 
 **NIN**
 
