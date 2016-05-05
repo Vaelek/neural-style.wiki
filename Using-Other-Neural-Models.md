@@ -52,6 +52,8 @@ Write down all the type: RELU layers and then separate them by comma's, in the e
     -content_layers relu2,relu5,relu8,relu11 -style_layers relu2,relu5,relu8,relu11
 Note that you have to call the exact same layers for both the content and the style.
 
+Comment: You CAN use or omit layers freely for content and style according to what you want or if you want to experiment. Different layers contribute to the result in different ways. But you need to give the layers explicitly for both style and content. Note also that higher layers may give in smaller loss values, so you omit some lower layers you might want increase content weight accordingly.
+
 **NIN example**
 
     th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
